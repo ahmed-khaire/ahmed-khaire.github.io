@@ -254,6 +254,7 @@
                 "nogbase nogbase nogbase contact"
                 "career career skills skills"
                 "projects projects projects projects"
+                "media media media media"
                 "clients clients clients clients";
             gap:12px;
             padding:0 24px 24px;
@@ -560,6 +561,17 @@
         .project__stat-value { font-family:var(--serif); font-size:1.05rem; color:var(--accent); line-height:1; }
         .project__stat-label { font-size:0.68rem; color:var(--text-3); font-weight:500; margin-top:1px; }
 
+        /* ======================== MEDIA CARD ======================== */
+        .media-card { grid-area:media; padding:20px 24px; display:flex; flex-direction:column; }
+        .media-card .card__label { margin-bottom:14px; }
+        .episode {
+            display:flex; align-items:center; gap:18px; padding:12px; border-radius:var(--r-sm);
+            border:1px solid var(--border); background:var(--bg); transition:border-color 0.15s ease-out, background 0.15s ease-out;
+        }
+        .episode:hover { border-color:var(--accent); background:var(--accent-sub); }
+        .episode__img { width:200px; height:auto; aspect-ratio:1200/630; border-radius:6px; object-fit:cover; flex-shrink:0; }
+        .episode__title { font-family:var(--serif); font-size:1.15rem; line-height:1.2; margin-bottom:4px; }
+
         /* ======================== CLIENTS CARD ======================== */
         .clients-card {
             grid-area:clients; padding:20px 28px;
@@ -597,6 +609,7 @@
                     "schedule career career"
                     "contact skills skills"
                     "projects projects projects"
+                    "media media media"
                     "clients clients clients";
                 height:auto; min-height:auto; padding-bottom:24px;
             }
@@ -612,11 +625,13 @@
                 grid-template-columns:1fr;
                 grid-template-rows: auto;
                 grid-template-areas:
-                    "hero" "about" "nogbase" "schedule" "projects"
+                    "hero" "about" "nogbase" "schedule" "projects" "media"
                     "contact" "career" "skills" "clients";
                 gap:10px; padding:0 16px 16px;
             }
             .projects-card__grid { grid-template-columns:1fr; }
+            .episode { flex-direction:column; align-items:flex-start; }
+            .episode__img { width:100%; }
             .nogbase-card__grid { grid-template-columns:1fr; }
             .nogbase-card__bottom { flex-direction:column; gap:12px; align-items:flex-start; }
             .nogbase-card { padding:20px; }
@@ -1020,6 +1035,20 @@
                     <a href="case-studies/majid-al-futtaim.html" class="project__cta">Read case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
                 </div>
             </div>
+        </article>
+
+        <!-- MEDIA -->
+        <article class="card media-card" id="media">
+            <span class="card__label">Media</span>
+            <a href="media/mira-business-fm-ai-dubai-real-estate.html" class="episode">
+                <img src="assets/og-mira-business-fm.jpg" alt="Ahmed Khaire with host Tim Elliott in the Mira Business FM studio" class="episode__img" width="1200" height="630" loading="lazy">
+                <div>
+                    <span class="project__scope">Podcast · Mira Business FM · Morning Drive</span>
+                    <h3 class="episode__title">How AI Is Reshaping the Future of Dubai Real Estate</h3>
+                    <p class="project__desc">With host Tim Elliott: AI agents, broker commissions, launch-day inventory, and what we're building at Nogbase with ChatGPT and Claude.</p>
+                    <span class="project__cta">Listen &amp; read the transcript <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                </div>
+            </a>
         </article>
 
         <!-- CONTACT (QR + vCard + Details) -->
