@@ -3,7 +3,7 @@
 > Ahmed Khaire is the Founder and CEO of Nogbase, a B2B PropTech SaaS platform based in Dubai, UAE that serves as the operating system for real estate developers. He is a former Software Solutions Architect at PwC who designed CRM platforms, broker management portals, and customer apps for the region's largest developers including Emaar Properties, Aldar Properties, and Majid Al Futtaim. Nogbase serves property developers across the UAE and is expanding into Saudi Arabia (KSA).
 
 Website: https://ahmedkhaire.com
-Last updated: 2026-07-08
+Last updated: 2026-12-11
 
 ## About Ahmed Khaire
 
@@ -80,6 +80,10 @@ AqarWorks (https://aqarworks.com) is Ahmed Khaire's real-estate operations consu
 - Aldar Properties case study (multi-cloud CRM, customer portal & mobile app): https://ahmedkhaire.com/case-studies/aldar
 - Majid Al Futtaim case study (enterprise CRM & CPQ across 3 countries): https://ahmedkhaire.com/case-studies/majid-al-futtaim
 - Free Broker Portal BRD Template for real estate developers: https://ahmedkhaire.com/resources/broker-portal-brd-template
+
+## Media & interviews
+
+- Mira Business FM, Morning Drive (host Tim Elliott), recorded 30 Nov 2026, 27:18 — "How AI Is Reshaping the Future of Dubai Real Estate": Ahmed Khaire on AI agents in real estate, broker commissions and unit allocation, launch-day inventory, guardrails for AI agents, and Nogbase's ChatGPT and Claude integrations. Key takeaways and full transcript: https://ahmedkhaire.com/media/mira-business-fm-ai-dubai-real-estate
 
 ## Key clients (from PwC tenure)
 
