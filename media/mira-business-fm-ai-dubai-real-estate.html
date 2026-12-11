@@ -121,6 +121,34 @@
     ]
 }
     </script>
+    <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "name": "How AI Is Reshaping Dubai Real Estate | Ahmed Khaire, Nogbase, on Mira Business FM",
+    "description": "Full episode of Mira Business FM's Morning Drive with host Tim Elliott and guest Ahmed Khaire, Founder & CEO of Nogbase: how AI agents are changing Dubai real estate launches, sales and broker commissions, and Nogbase's ChatGPT and Claude integrations.",
+    "thumbnailUrl": [
+        "https://i.ytimg.com/vi/gNjQFV2sEHY/maxresdefault.jpg",
+        "https://i.ytimg.com/vi/gNjQFV2sEHY/hqdefault.jpg"
+    ],
+    "uploadDate": "2026-12-11T08:15:28-08:00",
+    "duration": "PT27M18S",
+    "embedUrl": "https://www.youtube-nocookie.com/embed/gNjQFV2sEHY",
+    "url": "https://www.youtube.com/watch?v=gNjQFV2sEHY",
+    "inLanguage": "en",
+    "publisher": {
+        "@type": "Organization",
+        "name": "Nogbase",
+        "url": "https://nogbase.ae",
+        "sameAs": "https://www.youtube.com/@Nogbase"
+    },
+    "isPartOf": {
+        "@type": "PodcastEpisode",
+        "name": "How AI Is Reshaping the Future of Dubai Real Estate",
+        "url": "https://ahmedkhaire.com/media/mira-business-fm-ai-dubai-real-estate"
+    }
+}
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -178,7 +206,7 @@
 
             <div class="cs-body">
                 <section class="cs-sec" aria-labelledby="listen-h">
-                    <h2 class="cs-sec__label" id="listen-h">Listen</h2>
+                    <h2 class="cs-sec__label" id="listen-h">Watch &amp; Listen</h2>
                     <div class="ep-video" id="ep-video" hidden></div>
                     <div class="listen">
                         <a href="https://podcasts.apple.com/ae/podcast/how-ai-is-reshaping-the-future-of-dubai-real-estate/id1821878020?i=1000805210404" target="_blank" rel="noopener">
@@ -329,7 +357,7 @@
 
     <script>
         // Full episode on the Nogbase YouTube channel. Paste the video ID (the part after "v=") to show the embed; leave empty for listen buttons only.
-        const YOUTUBE_ID = '';
+        const YOUTUBE_ID = 'gNjQFV2sEHY';
         if (YOUTUBE_ID) {
             const slot = document.getElementById('ep-video');
             const f = document.createElement('iframe');
@@ -338,6 +366,7 @@
             f.loading = 'lazy';
             f.allow = 'accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
             f.allowFullscreen = true;
+            f.referrerPolicy = 'strict-origin-when-cross-origin';
             slot.append(f);
             slot.hidden = false;
         }
